@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lobos Corporations</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+        }
+        #loginScreen {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            background-color: #000;
+            color: #fff;
+            flex-direction: column;
+        }
+        #mainContent {
+            display: none;
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div id="loginScreen">
+    <h1>Bienvenido a Lobos Corporations</h1>
+    <button onclick="startApp()">Iniciar</button>
+    <audio id="scream">
+        <source src="audiouwu.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<div id="mainContent">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1fOrC58E2CM1xXgXFhPibKpTdW69iZI4UW1uSADaGK-hTiaMqXw-mubiyOENthwr6hIM&usqp=CAU" alt="Imagen principal" width="100%">
+</div>
+
+<script>
+    function startApp() {
+        // Reproducir sonido
+        document.getElementById('scream').play();
+        // Ocultar login y mostrar contenido principal
+        document.getElementById('loginScreen').style.display = 'none';
+        document.getElementById('mainContent').style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
